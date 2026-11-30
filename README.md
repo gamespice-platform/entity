@@ -1,4 +1,4 @@
-[![Entity - GameSpice addon](docs/banner.png)](https://moddingcommunity.com/a/61-gs-entity)
+[![Entity - GameSpice addon](https://raw.githubusercontent.com/gamespice-platform/entity/main/docs/banner.png)](https://moddingcommunity.com/a/61-gs-entity)
 
 One shared id for every world object, for Godot 4.7+. It hands out the integer ids that other addons, such as gs-combat, use to key their records, and it keeps two lookups: node to id, and your own key to id. Part of the [GameSpice](https://github.com/gamespice-platform) family. It needs only [GameSpice Core](https://github.com/gamespice-platform/core).
 
