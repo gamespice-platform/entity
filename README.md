@@ -6,10 +6,23 @@ GameSpice Entity is a GameSpice addon, MIT licensed and built with Claude Code, 
 
 Before this addon, each game invented its own ids. One used the peer id for players and a hash of the engine instance id for monsters. Two monsters could collide in silence, and the loser then stopped taking damage. GameSpice Entity is the one allocator that cannot collide.
 
-## Install
+## Install / Getting started
 
 1. Copy `addons/gs_entity/` and `addons/gs_core/` into your project.
 2. Enable gs-entity in *Project > Project Settings > Plugins*.
+
+```bash
+git clone https://github.com/gamespice-platform/entity
+cp -r entity/addons/gs_entity your-project/addons/   # then enable the plugin
+```
+
+## What it does
+
+| Topic | What it does |
+| --- | --- |
+| Limits | The id layout is fixed: `id = kind * 10^12 + serial`. |
+| What is not here | There is no base class for entities, because this family keeps state in a record beside the node. |
+| Who uses it | The client shell in GameSpice Server Deploy links it as well. |
 
 ## What an id is
 
@@ -119,6 +132,11 @@ These games vendor it:
 - [Wipeout](https://zeesgames.com/wipeout)
 
 The whole collection is at [zeesgames.com](https://zeesgames.com).
+
+## Documentation
+
+- [`docs/design.md`](docs/design.md): GameSpice Entity design.
+- [`docs/history.md`](docs/history.md): GameSpice Entity history.
 
 ## Status
 
